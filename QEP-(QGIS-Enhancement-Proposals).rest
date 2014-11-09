@@ -1,0 +1,16 @@
+Current QEP and their status
+-----------------------------
+
+Adopted
+~~~~~~~~~~
+- `#1: QEP process definition <https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-1-purpose-and-format.rst>`_ (Adopted 10/11/2014).
+
+In Progress
+~~~~~~~~~~~~~
+- `#2: QGIS Server Python Plugins   <>`_ 
+- `#3: Virtual Layers    <>`_ 
+- `#4: Long Term Releases     <>`_ 
+- `#5: stricter unit tests     <>`_ 
+- `#6: CAD tools   <>`_ 
+- `#7: Rename composer    <>`_ 
+- `#7: Geometry redesign  <>`_ 
